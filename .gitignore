@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Éditeur, système et secrets
+.vscode/
+.env
+Thumbs.db
+.DS_Store
+
+# Rendu et outils locaux (non publiés)
+*.pdf
+*.docx
+preparer_depot.ps1
+*.sauvegarde
